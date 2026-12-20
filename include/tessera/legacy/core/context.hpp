@@ -1,5 +1,5 @@
-//  context.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  context.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -17,12 +17,12 @@
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 #pragma once
-#include <tessera/legacy/common/common.hpp>
-#include <tessera/legacy/common/AtomData.hpp>
+#include <mathcloud/legacy/common/common.hpp>
+#include <mathcloud/legacy/common/AtomData.hpp>
 
-using ComAtomConstant = tessera::common::AtomConstant;
+using ComAtomConstant = mathcloud::common::AtomConstant;
 
-namespace tessera::legacy {
+namespace mathcloud::legacy {
     namespace core {
         struct context
         {

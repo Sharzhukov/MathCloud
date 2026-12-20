@@ -1,8 +1,8 @@
 function(check_cli label feed expected_answers)
-    set(input "${CMAKE_CURRENT_BINARY_DIR}/tessera-cli-smoke-${label}.txt")
+    set(input "${CMAKE_CURRENT_BINARY_DIR}/mathcloud-cli-smoke-${label}.txt")
     file(WRITE "${input}" "${feed}")
     execute_process(
-        COMMAND "${TESSERA_CLI}"
+        COMMAND "${MATHCLOUD_CLI}"
         INPUT_FILE "${input}"
         OUTPUT_VARIABLE output
         ERROR_VARIABLE error
@@ -10,7 +10,7 @@ function(check_cli label feed expected_answers)
         TIMEOUT 5
     )
     file(REMOVE "${input}")
-    string(FIND "${output}" "Tessera v${TESSERA_VERSION}" banner)
+    string(FIND "${output}" "MathCloud v${MATHCLOUD_VERSION}" banner)
     string(FIND "${output}" "Bye." farewell)
     string(REGEX MATCHALL "= " answers "${output}")
     list(LENGTH answers count)

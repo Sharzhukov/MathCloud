@@ -1,5 +1,5 @@
-//  parser.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  parser.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -23,8 +23,8 @@
 #include <string_view>
 #include <utility>
 #include <algorithm>
-#include <tessera/current/core/lexer.hpp>
-#include <tessera/current/core/context.hpp>
+#include <mathcloud/current/core/lexer.hpp>
+#include <mathcloud/current/core/context.hpp>
 
 class Parser {
 public:

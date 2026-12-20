@@ -1,5 +1,5 @@
-//  app/main.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  app/main.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -20,7 +20,7 @@
 #include <string>
 
 int main() {
-    std::cout << "Tessera v" TESSERA_VERSION "\n";
+    std::cout << "MathCloud v" MATHCLOUD_VERSION "\n";
     std::cout << "Type 'exit' or press Ctrl+D to quit.\n\n";
 
     std::string line;

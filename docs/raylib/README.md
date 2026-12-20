@@ -1,7 +1,7 @@
-# raylib 6.2 для Tessera
+# raylib 6.2 для MathCloud
 
 raylib рисует в отдельном окне и даёт доступ к клавиатуре и мыши.
-В отличие от FTXUI, это не интерфейс внутри терминала. В Tessera raylib
+В отличие от FTXUI, это не интерфейс внутри терминала. В MathCloud raylib
 пока **не подключена**: справочник нужен для экспериментов с будущим
 графическим интерфейсом. Эта папка не меняет зависимости и сборку проекта.
 
@@ -13,7 +13,7 @@ raylib рисует в отдельном окне и даёт доступ к �
   Файлы взяты из [релиза 6.2](https://github.com/raysan5/raylib/releases/tag/6.2).
 - [Официальная шпаргалка raylib 6.2 (PDF)](https://www.raylib.com/cheatsheet/raylib_cheatsheet_v6.2.pdf).
 - [Все примеры 6.2](https://github.com/raysan5/raylib/tree/02566453880e06bec97f5b8160fa6fe1e98397ca/examples).
-- [FTXUI в Tessera](../ftxui/README.md), если нужен именно терминальный UI.
+- [FTXUI в MathCloud](../ftxui/README.md), если нужен именно терминальный UI.
 
 ## В каком порядке смотреть примеры
 
@@ -24,7 +24,7 @@ raylib рисует в отдельном окне и даёт доступ к �
 | Нарисовать панели и текст | [shapes_basic_shapes.c](https://github.com/raysan5/raylib/blob/02566453880e06bec97f5b8160fa6fe1e98397ca/examples/shapes/shapes_basic_shapes.c) | Прямоугольники, линии, подписи и экранные координаты. |
 | Сделать поле ввода | [text_input_box.c](https://github.com/raysan5/raylib/blob/02566453880e06bec97f5b8160fa6fe1e98397ca/examples/text/text_input_box.c) | `GetCharPressed`, буфер ввода, удаление символов. Это простой пример, не готовое Unicode-поле. |
 | Показать график | [core_2d_camera.c](https://github.com/raysan5/raylib/blob/02566453880e06bec97f5b8160fa6fe1e98397ca/examples/core/core_2d_camera.c) | `Camera2D`, `BeginMode2D`, панорамирование и масштаб. |
-| Посмотреть 3D позже | [core_3d_camera_mode.c](https://github.com/raysan5/raylib/blob/02566453880e06bec97f5b8160fa6fe1e98397ca/examples/core/core_3d_camera_mode.c) | `Camera3D` и `BeginMode3D`. Для первого окна Tessera не нужны. |
+| Посмотреть 3D позже | [core_3d_camera_mode.c](https://github.com/raysan5/raylib/blob/02566453880e06bec97f5b8160fa6fe1e98397ca/examples/core/core_3d_camera_mode.c) | `Camera3D` и `BeginMode3D`. Для первого окна MathCloud не нужны. |
 
 ## Что попробовать первым
 

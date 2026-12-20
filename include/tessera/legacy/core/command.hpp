@@ -1,5 +1,5 @@
-//  command.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  command.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -17,9 +17,9 @@
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 #pragma once
-#include <tessera/legacy/common/common.hpp>
+#include <mathcloud/legacy/common/common.hpp>
 
-namespace tessera::legacy {
+namespace mathcloud::legacy {
     namespace core {
         class command
         {

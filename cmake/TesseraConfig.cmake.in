@@ -6,10 +6,10 @@ if(UNIX AND NOT APPLE)
     find_dependency(Threads)
 endif()
 
-include("${CMAKE_CURRENT_LIST_DIR}/TesseraTargets.cmake")
+include("${CMAKE_CURRENT_LIST_DIR}/MathCloudTargets.cmake")
 
-check_required_components(Tessera)
+check_required_components(MathCloud)
 # Preserve the old exported target name for existing consumers.
-if(NOT TARGET Tessera::TesseraCore AND TARGET Tessera::Core)
-    add_library(Tessera::TesseraCore ALIAS Tessera::Core)
+if(NOT TARGET MathCloud::MathCloudCore AND TARGET MathCloud::Core)
+    add_library(MathCloud::MathCloudCore ALIAS MathCloud::Core)
 endif()

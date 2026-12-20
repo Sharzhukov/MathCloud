@@ -1,5 +1,5 @@
-//  common.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  common.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //

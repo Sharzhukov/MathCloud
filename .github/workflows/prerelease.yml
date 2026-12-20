@@ -9,14 +9,14 @@ on:
 permissions: {}
 
 concurrency:
-  group: tessera-prerelease-${{ github.event.workflow_run.head_sha }}
+  group: mathcloud-prerelease-${{ github.event.workflow_run.head_sha }}
   cancel-in-progress: false
 
 jobs:
   publish:
     name: Publish verified main prerelease
     if: >-
-      github.repository == 'Sharzhukov/Tessera' &&
+      github.repository == 'Sharzhukov/MathCloud' &&
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'push' &&
       github.event.workflow_run.head_branch == 'main' &&
@@ -36,7 +36,7 @@ jobs:
         with:
           github-token: ${{ github.token }}
           run-id: ${{ github.event.workflow_run.id }}
-          pattern: tessera-*
+          pattern: mathcloud-*
           path: dist
           merge-multiple: true
       - name: Verify and publish the prerelease

@@ -1,5 +1,5 @@
-//  sandbox/main.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  sandbox/main.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -19,28 +19,28 @@
 #include <cstdlib>
 #define CURRENT_PROJECT true
 #if CURRENT_PROJECT
-#include <tessera/current/core/lexer.hpp>
-#include <tessera/current/core/parser.hpp>
+#include <mathcloud/current/core/lexer.hpp>
+#include <mathcloud/current/core/parser.hpp>
 
 #else
-#include <tessera/legacy/core/lexer.hpp>
-#include <tessera/legacy/core/parser.hpp>
+#include <mathcloud/legacy/core/lexer.hpp>
+#include <mathcloud/legacy/core/parser.hpp>
 
 #endif
 
 int main() {
     #if CURRENT_PROJECT
-    //tessera::current::core::lexer lex;
-    tessera::current::core::parser pars;
+    //mathcloud::current::core::lexer lex;
+    mathcloud::current::core::parser pars;
 
 
     #else
-    tessera::legacy::core::lexer lex;
-    tessera::legacy::core::parser pars;
+    mathcloud::legacy::core::lexer lex;
+    mathcloud::legacy::core::parser pars;
 
     std::string commandReturn = "exit";
     while (true) {
-        std::cout << "Tessera $~ ";
+        std::cout << "MathCloud $~ ";
         std::string userString2Lexer;
         std::getline(std::cin, userString2Lexer);
         //if (userString2Lexer == commandReturn) { break; }

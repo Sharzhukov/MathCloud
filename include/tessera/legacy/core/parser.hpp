@@ -1,5 +1,5 @@
-//  parser.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  parser.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -17,12 +17,12 @@
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 #pragma once
-#include <tessera/legacy/common/common.hpp>
-#include <tessera/legacy/common/AtomData.hpp>
-#include <tessera/legacy/core/lexer.hpp>
-#include <tessera/legacy/core/context.hpp>
+#include <mathcloud/legacy/common/common.hpp>
+#include <mathcloud/legacy/common/AtomData.hpp>
+#include <mathcloud/legacy/core/lexer.hpp>
+#include <mathcloud/legacy/core/context.hpp>
 
-namespace tessera::legacy {
+namespace mathcloud::legacy {
     namespace core {
         class parser
         {

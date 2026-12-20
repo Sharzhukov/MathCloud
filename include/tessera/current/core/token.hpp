@@ -1,5 +1,5 @@
-//  token.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  token.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -17,4 +17,4 @@
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 #pragma once
-#include <tessera/current/core/lexer.hpp>
+#include <mathcloud/current/core/lexer.hpp>

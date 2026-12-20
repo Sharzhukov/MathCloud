@@ -8,8 +8,8 @@ from scripts import publish_prerelease as app
 
 SHA = "1" * 40
 NAME = f"build-{SHA}"
-URL = "https://github.com/owner/Tessera/actions/runs/42"
-ARCHIVES = [f"tessera-v0.1.0-{suffix}" for suffix in app.SUFFIXES]
+URL = "https://github.com/owner/MathCloud/actions/runs/42"
+ARCHIVES = [f"mathcloud-v0.1.0-{suffix}" for suffix in app.SUFFIXES]
 
 
 def create_artifacts(directory):
@@ -41,7 +41,7 @@ class FakeGitHub:
     def call(self, endpoint, method, data):
         self.writes.append((endpoint, method, copy.deepcopy(data)))
         if endpoint == "releases" and method == "POST":
-            self.release = {"id": 1, "html_url": f"https://github.com/owner/Tessera/releases/tag/{NAME}",
+            self.release = {"id": 1, "html_url": f"https://github.com/owner/MathCloud/releases/tag/{NAME}",
                             **data}
         elif endpoint == "releases/1" and method == "PATCH":
             assert len(self.uploaded) == 4 and len(self.assets(1)) == 4

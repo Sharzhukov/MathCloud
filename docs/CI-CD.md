@@ -8,7 +8,7 @@ any platform or repository hygiene check fails.
 Open the workflow run's **Artifacts** section to download the platform archive
 and its SHA-256 checksum. The build reopens each archive and starts the extracted
 executable, and verifies that a separate CMake project can find and use the
-installed `Tessera::Core` target. These checks do not by themselves publish a
+installed `MathCloud::Core` target. These checks do not by themselves publish a
 release or assert that the math evaluator already exists.
 
 The test matrix builds the Debug presets, including the optional FTXUI
@@ -19,8 +19,8 @@ executable. The current tests cover:
   interactive rendering or calculation.
 - Legacy context variables and constants.
 
-The packaged release build disables legacy and builds the plain `tessera`
-CLI. **The archives do not include `tessera_tui` or the SDK.** The installed
+The packaged release build disables legacy and builds the plain `mathcloud`
+CLI. **The archives do not include `mathcloud_tui` or the SDK.** The installed
 SDK smoke test is a separate CI step. To build the TUI locally, follow the
 [quick start](CMake-Short%20Build.md).
 
@@ -66,7 +66,7 @@ project version is `0.1.0` and you intend to publish that release:
 ```bash
 git switch main
 git pull --ff-only
-git tag -a v0.1.0 -m "Tessera v0.1.0"
+git tag -a v0.1.0 -m "MathCloud v0.1.0"
 git push origin refs/tags/v0.1.0
 ```
 

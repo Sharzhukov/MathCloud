@@ -1,5 +1,5 @@
-//  tests/main.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  tests/main.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -18,10 +18,10 @@
 
 #include <catch2/catch_approx.hpp>
 #include <catch2/catch_test_macros.hpp>
-#include <tessera/legacy/core/context.hpp>
+#include <mathcloud/legacy/core/context.hpp>
 
 TEST_CASE("legacy context can read and overwrite variables") {
-    tessera::legacy::core::context context;
+    mathcloud::legacy::core::context context;
     REQUIRE(context.GetVariable("missing") == 0.0);
     context.SetVariable("x", 2.5);
     REQUIRE(context.GetVariable("x") == 2.5);
@@ -30,7 +30,7 @@ TEST_CASE("legacy context can read and overwrite variables") {
 }
 
 TEST_CASE("legacy context starts with mathematical constants") {
-    const tessera::legacy::core::context context;
-    REQUIRE(context.m_constants.at(tessera::common::AtomConstant::e_pi) == Catch::Approx(3.141592653589793));
-    REQUIRE(context.m_constants.at(tessera::common::AtomConstant::e_euler) == Catch::Approx(2.718281828459045));
+    const mathcloud::legacy::core::context context;
+    REQUIRE(context.m_constants.at(mathcloud::common::AtomConstant::e_pi) == Catch::Approx(3.141592653589793));
+    REQUIRE(context.m_constants.at(mathcloud::common::AtomConstant::e_euler) == Catch::Approx(2.718281828459045));
 }

@@ -81,10 +81,10 @@ jobs:
 
       - name: Configure release
         if: matrix.release_preset != ''
-        run: cmake --preset ${{ matrix.release_preset }} -DTESSERA_BUILD_LEGACY=OFF
+        run: cmake --preset ${{ matrix.release_preset }} -DMATHCLOUD_BUILD_LEGACY=OFF
       - name: Build release
         if: matrix.release_preset != ''
-        run: cmake --build --preset ${{ matrix.release_preset }} --target tessera --parallel 3
+        run: cmake --build --preset ${{ matrix.release_preset }} --target mathcloud --parallel 3
       - name: Test installed CMake package
         if: matrix.release_preset != ''
         shell: bash
@@ -106,8 +106,8 @@ jobs:
           $version = Select-String -Path CMakeLists.txt -Pattern '^\s*VERSION\s+([0-9]+\.[0-9]+\.[0-9]+)\s*$' | Select-Object -First 1
           if (-not $version) { throw 'Could not read the CMake project version.' }
           $tag = 'v' + $version.Matches[0].Groups[1].Value
-          $base = "tessera-$tag-$env:TARGET"
-          $exe = if ($IsWindows) { 'tessera.exe' } else { 'tessera' }
+          $base = "mathcloud-$tag-$env:TARGET"
+          $exe = if ($IsWindows) { 'mathcloud.exe' } else { 'mathcloud' }
           $binary = Join-Path "build/$env:PRESET/bin" $exe
           New-Item -ItemType Directory -Path "stage/$base", dist, verify | Out-Null
           Copy-Item -Path $binary, 'LICENSE', 'NOTICE' -Destination "stage/$base"
@@ -124,7 +124,7 @@ jobs:
           }
           $verified = Join-Path "verify/$base" $exe
           $output = 'exit' | & $verified
-          $expected = [regex]::Escape("Tessera " + $tag)
+          $expected = [regex]::Escape("MathCloud " + $tag)
           if ($LASTEXITCODE -ne 0 -or ($output -join "`n") -notmatch $expected -or ($output -join "`n") -notmatch 'Bye\.') {
             throw 'The extracted CLI did not start, exit, or report its release version.'
           }
@@ -133,7 +133,7 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: matrix.release_preset != ''
         with:
-          name: tessera-${{ matrix.release_target }}
+          name: mathcloud-${{ matrix.release_target }}
           path: dist/*
           if-no-files-found: error
           retention-days: 7

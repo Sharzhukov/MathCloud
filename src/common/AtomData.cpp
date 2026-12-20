@@ -1,5 +1,5 @@
-//  AtomData.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  AtomData.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //

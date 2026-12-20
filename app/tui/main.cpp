@@ -1,5 +1,5 @@
-//  app/tui/main.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  app/tui/main.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -27,7 +27,7 @@
 
 int main(int argc, char** argv) {
     if (argc == 2 && std::string_view(argv[1]) == "--help") {
-        std::cout << "Tessera TUI\nEnter: submit expression. Esc: quit.\n";
+        std::cout << "MathCloud TUI\nEnter: submit expression. Esc: quit.\n";
         return 0;
     }
 
@@ -51,7 +51,7 @@ int main(int argc, char** argv) {
     auto view = ftxui::Renderer(input, [&] {
         using namespace ftxui;
         return vbox({
-            text("Tessera") | bold,
+            text("MathCloud") | bold,
             separator(),
             hbox({text("Expression: "), input->Render() | flex}),
             paragraph(status),

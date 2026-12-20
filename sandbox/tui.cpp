@@ -1,5 +1,5 @@
-//  sandbox/main.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  sandbox/main.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -30,8 +30,8 @@
 #include <ftxui/component/event.hpp>
 #include <ftxui/component/screen_interactive.hpp>
 #include <ftxui/dom/elements.hpp>
-#include <tessera/legacy/core/lexer.hpp>
-#include <tessera/legacy/core/parser.hpp>
+#include <mathcloud/legacy/core/lexer.hpp>
+#include <mathcloud/legacy/core/parser.hpp>
 
 namespace {
 
@@ -97,7 +97,7 @@ Evaluation evaluate(const std::string& expression) {
 
     std::ostringstream diagnostics;
     CaptureOutput capture(diagnostics);
-    tessera::legacy::core::lexer lexer;
+    mathcloud::legacy::core::lexer lexer;
     lexer.SetUserDataString(expression);
     if (!lexer.TransformDataToToken()) {
         return {false, diagnostics.str(), {}};
@@ -113,7 +113,7 @@ Evaluation evaluate(const std::string& expression) {
         return {false, "Expected numbers and binary operators; check the parentheses.", token_line};
     }
 
-    tessera::legacy::core::parser parser;
+    mathcloud::legacy::core::parser parser;
     parser.SetTokensData(tokens);
     if (!parser.TransformTokenToResult()) {
         auto error = diagnostics.str();
@@ -145,7 +145,7 @@ int run_tui() {
         const Color status_color = !submitted ? Color()
             : Color(result.ok ? Color::GreenLight : Color::RedLight);
         return vbox({
-            hbox({text(" TESSERA / SANDBOX") | bold | color(accent),
+            hbox({text(" MATHCLOUD / SANDBOX") | bold | color(accent),
                   filler(), text("LEGACY ") | dim}),
             separator(),
             hbox({text("  > ") | bold | color(accent), input->Render() | flex}),
@@ -169,7 +169,7 @@ int run_tui() {
 
 int main(int argc, char** argv) {
     if (argc == 2 && std::string_view(argv[1]) == "--help") {
-        std::cout << "Tessera legacy sandbox TUI\nEnter: evaluate. Esc: quit.\n"
+        std::cout << "MathCloud legacy sandbox TUI\nEnter: evaluate. Esc: quit.\n"
                      "Use --eval \"expression\" for a non-interactive check.\n";
         return 0;
     }
@@ -180,7 +180,7 @@ int main(int argc, char** argv) {
         return result.ok ? 0 : 1;
     }
     if (argc != 1) {
-        std::cerr << "Usage: tessera_sandbox_tui [--help | --eval EXPRESSION]\n";
+        std::cerr << "Usage: mathcloud_sandbox_tui [--help | --eval EXPRESSION]\n";
         return 2;
     }
     return run_tui();

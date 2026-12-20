@@ -42,7 +42,7 @@ Please include:
 
 ## Scope
 
-Tessera is a standalone application that reads text and computes results. It does not access the network, does not read files unless asked to, and does not require elevated privileges.
+MathCloud is a standalone application that reads text and computes results. It does not access the network, does not read files unless asked to, and does not require elevated privileges.
 
 The attack surface is limited to:
 

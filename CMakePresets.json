@@ -8,10 +8,10 @@
       "hidden": true,
       "binaryDir": "${sourceDir}/build/${presetName}",
       "cacheVariables": {
-        "TESSERA_BUILD_LIBRARY": "ON",
-        "TESSERA_BUILD_APP":     "ON",
-        "TESSERA_BUILD_SANDBOX": "ON",
-        "TESSERA_BUILD_TESTS":   "ON"
+        "MATHCLOUD_BUILD_LIBRARY": "ON",
+        "MATHCLOUD_BUILD_APP":     "ON",
+        "MATHCLOUD_BUILD_SANDBOX": "ON",
+        "MATHCLOUD_BUILD_TESTS":   "ON"
       }
     },
     {
@@ -22,7 +22,7 @@
       "generator": "Ninja",
       "cacheVariables": {
         "CMAKE_BUILD_TYPE": "Debug",
-        "TESSERA_BUILD_TUI": "ON",
+        "MATHCLOUD_BUILD_TUI": "ON",
         "CMAKE_OSX_DEPLOYMENT_TARGET": "11.0"
       }
     },
@@ -36,15 +36,15 @@
         "CMAKE_BUILD_TYPE": "Release",
         "CMAKE_OSX_DEPLOYMENT_TARGET": "11.0",
         "CMAKE_OSX_ARCHITECTURES": "arm64;x86_64",
-        "TESSERA_BUILD_SANDBOX": "OFF",
-        "TESSERA_BUILD_TESTS":   "OFF"
+        "MATHCLOUD_BUILD_SANDBOX": "OFF",
+        "MATHCLOUD_BUILD_TESTS":   "OFF"
       }
     },
     {
       "name": "macos-debug-asan",
       "displayName": "macOS Debug + ASan/UBSan",
       "inherits": "macos-debug",
-      "cacheVariables": { "TESSERA_ENABLE_SANITIZERS": "ON" }
+      "cacheVariables": { "MATHCLOUD_ENABLE_SANITIZERS": "ON" }
     },
     {
       "name": "linux-debug",
@@ -52,7 +52,7 @@
       "inherits": "base",
       "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Linux" },
       "generator": "Ninja",
-      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug", "TESSERA_BUILD_TUI": "ON" }
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug", "MATHCLOUD_BUILD_TUI": "ON" }
     },
     {
       "name": "linux-release",
@@ -62,21 +62,21 @@
       "generator": "Ninja",
       "cacheVariables": {
         "CMAKE_BUILD_TYPE": "Release",
-        "TESSERA_BUILD_SANDBOX": "OFF",
-        "TESSERA_BUILD_TESTS":   "OFF"
+        "MATHCLOUD_BUILD_SANDBOX": "OFF",
+        "MATHCLOUD_BUILD_TESTS":   "OFF"
       }
     },
     {
       "name": "linux-debug-strict",
       "displayName": "Linux Debug + -Werror (CI)",
       "inherits": "linux-debug",
-      "cacheVariables": { "TESSERA_WARNINGS_AS_ERRORS": "ON" }
+      "cacheVariables": { "MATHCLOUD_WARNINGS_AS_ERRORS": "ON" }
     },
     {
       "name": "linux-debug-asan",
       "displayName": "Linux Debug + ASan/UBSan",
       "inherits": "linux-debug",
-      "cacheVariables": { "TESSERA_ENABLE_SANITIZERS": "ON" }
+      "cacheVariables": { "MATHCLOUD_ENABLE_SANITIZERS": "ON" }
     },
     {
       "name": "windows-debug",
@@ -84,7 +84,7 @@
       "inherits": "base",
       "condition": { "type": "equals", "lhs": "${hostSystemName}", "rhs": "Windows" },
       "generator": "Ninja",
-      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug", "TESSERA_BUILD_TUI": "ON" }
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Debug", "MATHCLOUD_BUILD_TUI": "ON" }
     },
     {
       "name": "windows-release",
@@ -94,8 +94,8 @@
       "generator": "Ninja Multi-Config",
       "cacheVariables": {
         "CMAKE_CONFIGURATION_TYPES": "Debug;Release",
-        "TESSERA_BUILD_SANDBOX": "OFF",
-        "TESSERA_BUILD_TESTS":   "OFF"
+        "MATHCLOUD_BUILD_SANDBOX": "OFF",
+        "MATHCLOUD_BUILD_TESTS":   "OFF"
       }
     }
   ],

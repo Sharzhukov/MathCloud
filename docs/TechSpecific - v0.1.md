@@ -1,7 +1,7 @@
-# Tessera — Technical Specification v0.1
+# MathCloud — Technical Specification v0.1
 
 This is the **target behavior** for v0.1, not a list of working features.
-Today `tessera` reads a line and prints a placeholder; `tessera_tui` accepts
+Today `mathcloud` reads a line and prints a placeholder; `mathcloud_tui` accepts
 input in an interactive terminal and acknowledges it. Neither computes the
 result. The current lexer and parser are being rebuilt.
 
@@ -21,7 +21,7 @@ second front end in the terminal, not a desktop window. Both should eventually
 use the same engine. A desktop GUI, plotting, matrices, and physics are outside
 this scope.
 
-**Name:** Tessera.
+**Name:** MathCloud.
 **Style:** C++17, cross-platform (macOS / Linux / Windows).
 
 ---
@@ -33,7 +33,7 @@ The program starts, prints a `> ` prompt, reads a line, prints the result or an 
 **Target session (not the current output):**
 
 ```
-Tessera v0.1.0
+MathCloud v0.1.0
 Type 'exit' or press Ctrl+D to quit.
 
 > 2 + 2 * 3

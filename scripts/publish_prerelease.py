@@ -13,7 +13,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
 SUFFIXES = ("linux-x86_64.tar.gz", "macos-universal.tar.gz", "windows-x86_64.zip")
-ARCHIVE = re.compile(r"tessera-(v[0-9]+\.[0-9]+\.[0-9]+)-(" +
+ARCHIVE = re.compile(r"mathcloud-(v[0-9]+\.[0-9]+\.[0-9]+)-(" +
                      "|".join(re.escape(suffix) for suffix in SUFFIXES) + r")\Z")
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 REPOSITORY = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+\Z")
@@ -44,9 +44,9 @@ def load_artifacts(directory):
     matches = [match for name in files if (match := ARCHIVE.fullmatch(name))]
     versions = {match[1] for match in matches}
     if len(versions) != 1 or len(matches) != len(SUFFIXES):
-        raise ValueError("Expected three archives for one Tessera version")
+        raise ValueError("Expected three archives for one MathCloud version")
     version = next(iter(versions))
-    names = [f"tessera-{version}-{suffix}" for suffix in SUFFIXES]
+    names = [f"mathcloud-{version}-{suffix}" for suffix in SUFFIXES]
     if set(files) != set(names) | {f"{name}.sha256" for name in names}:
         raise ValueError("Expected exactly the three platform archives and sidecars")
 
@@ -86,7 +86,7 @@ class GitHub:
             "Authorization": f"Bearer {self.token}",
             "Accept": "application/vnd.github+json",
             "X-GitHub-Api-Version": "2022-11-28",
-            "User-Agent": "Tessera-prerelease",
+            "User-Agent": "MathCloud-prerelease",
         }
         if content_type is None and data is not None:
             data = json.dumps(data).encode("utf-8")
@@ -193,10 +193,10 @@ def publish(api, sha, run_url, payloads):
         release = api.call("releases", "POST", {
             "tag_name": tag,
             "target_commitish": sha,
-            "name": f"Tessera development build {sha[:12]}",
+            "name": f"MathCloud development build {sha[:12]}",
             "body": (f"Automated prerelease for commit `{sha}`.\n\n"
                      f"Verified [CI run]({run_url}). SHA-256 values are in `SHA256SUMS.txt`.\n\n"
-                     "Development build; not a stable Tessera version."),
+                     "Development build; not a stable MathCloud version."),
             "draft": True,
             "prerelease": True,
             "make_latest": "false",

@@ -1,5 +1,5 @@
-//  lexer.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  lexer.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -20,14 +20,14 @@
 #include <array>
 #include <vector>
 #include <map>
-#include <tessera/legacy/common/common.hpp>
-#include <tessera/legacy/common/AtomData.hpp>
+#include <mathcloud/legacy/common/common.hpp>
+#include <mathcloud/legacy/common/AtomData.hpp>
 
-using ComAtomDataType = tessera::common::AtomDataType;
-using ComAtomMark = tessera::common::AtomMark;
-using ComAtomConstant = tessera::common::AtomConstant;
+using ComAtomDataType = mathcloud::common::AtomDataType;
+using ComAtomMark = mathcloud::common::AtomMark;
+using ComAtomConstant = mathcloud::common::AtomConstant;
 
-namespace tessera::legacy {
+namespace mathcloud::legacy {
     namespace core {
 
         class Atom

@@ -1,5 +1,5 @@
-//  common.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  common.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -20,7 +20,7 @@
 
 #include "AtomData.hpp"
 
-namespace tessera {
+namespace mathcloud {
     inline namespace current {
         namespace common {}
         namespace components {}

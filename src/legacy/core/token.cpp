@@ -1,5 +1,5 @@
-//  token.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  token.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -16,9 +16,9 @@
 //  You should have received a copy of the GNU General Public License
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-#include <tessera/legacy/core/token.hpp>
+#include <mathcloud/legacy/core/token.hpp>
 
-namespace tessera::legacy {
+namespace mathcloud::legacy {
     namespace core {
         token::token() : m_memoryAtomList{} {}
         token::~token() {}

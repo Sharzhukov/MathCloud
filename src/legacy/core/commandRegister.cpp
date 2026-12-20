@@ -1,5 +1,5 @@
-//  commandRegister.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  commandRegister.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -16,14 +16,14 @@
 //  You should have received a copy of the GNU General Public License
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-#include <tessera/legacy/core/commandRegister.hpp>
+#include <mathcloud/legacy/core/commandRegister.hpp>
 
-namespace tessera::legacy {
+namespace mathcloud::legacy {
     namespace core {
         commandRegister::commandRegister() : m_commandList{} {
-            RegisterCommand(command("help", "Show all Tessera commands"));
+            RegisterCommand(command("help", "Show all MathCloud commands"));
             RegisterCommand(command("clear", "Clear console session"));
-            RegisterCommand(command("exit", "Exit Tessera calculator"));
+            RegisterCommand(command("exit", "Exit MathCloud calculator"));
         }
 
         commandRegister::~commandRegister() {}

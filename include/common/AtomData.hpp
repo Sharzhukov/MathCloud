@@ -1,5 +1,5 @@
-//  AtomData.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  AtomData.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -21,7 +21,7 @@
 #include <cstddef>
 #include <string>
 
-namespace tessera::common {
+namespace mathcloud::common {
     enum class TokenKind {
         Invalid,     // Нераспознанный фрагмент ввода.
         Number,      // Числовой литерал, например 42 или 2.5.

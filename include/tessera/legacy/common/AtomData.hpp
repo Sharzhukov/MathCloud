@@ -1,5 +1,5 @@
-//  AtomData.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  AtomData.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -18,7 +18,7 @@
 
 #pragma once
 
-namespace tessera {
+namespace mathcloud {
     namespace common {
         enum class AtomDataType {
             // Scalars (Tokens & Values) | Скаляры (Токены и Значения)

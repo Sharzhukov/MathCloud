@@ -1,5 +1,5 @@
-//  command.hpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  command.hpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //

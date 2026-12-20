@@ -1,4 +1,4 @@
-# Tessera
+# MathCloud
 
 ![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)
 ![CMake](https://img.shields.io/badge/CMake-3.25%2B-green.svg)
@@ -7,7 +7,7 @@
 
 > **Math expression parser, evaluator and visualizer.**
 
-Tessera is a C++17 project for parsing and evaluating mathematical expressions, with function plotting planned for a later version.
+MathCloud is a C++17 project for parsing and evaluating mathematical expressions, with function plotting planned for a later version.
 
 **Status:** early development. The cross-platform CLI starts, accepts input, and exits, but the main executable does not yet evaluate expressions. The legacy sandbox is for experiments, not the public CLI. See the [roadmap](#-roadmap).
 ---
@@ -89,14 +89,14 @@ cmake --list-presets
 
 ## ▶️ Run the CLI
 
-- macOS: `./build/macos-debug/bin/tessera`
-- Linux: `./build/linux-debug/bin/tessera`
-- Windows (PowerShell): `./build/windows-debug/bin/tessera.exe`
+- macOS: `./build/macos-debug/bin/mathcloud`
+- Linux: `./build/linux-debug/bin/mathcloud`
+- Windows (PowerShell): `./build/windows-debug/bin/mathcloud.exe`
 
 Current behavior:
 
 ```text
-Tessera v0.1.0
+MathCloud v0.1.0
 Type 'exit' or press Ctrl+D to quit.
 
 > 2 + 2 * 3
@@ -109,13 +109,13 @@ The planned v0.1 evaluator will return `8` for `2 + 2 * 3`, `1` for `sin(pi / 2)
 
 ## Terminal UI (FTXUI)
 
-The debug presets also build `tessera_tui` in the same `bin` directory as
-`tessera`. Run it in an interactive terminal. Type an expression and press Enter;
+The debug presets also build `mathcloud_tui` in the same `bin` directory as
+`mathcloud`. Run it in an interactive terminal. Type an expression and press Enter;
 press Esc to quit. The UI acknowledges the input, but it does not calculate a
 result until the new evaluator is connected. The regular CLI is unchanged.
 
-For custom builds, enable it with `-DTESSERA_BUILD_TUI=ON`. The first TUI build
-fetches the pinned FTXUI source. Pass `-DTESSERA_BUILD_TUI=OFF` to skip it,
+For custom builds, enable it with `-DMATHCLOUD_BUILD_TUI=ON`. The first TUI build
+fetches the pinned FTXUI source. Pass `-DMATHCLOUD_BUILD_TUI=OFF` to skip it,
 including with a debug preset. Release presets still build the plain CLI.
 
 ## 🧪 What CI checks

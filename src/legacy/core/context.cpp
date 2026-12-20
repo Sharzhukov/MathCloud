@@ -1,5 +1,5 @@
-//  context.cpp (Tessera)
-//  Tessera — Math expression parser, evaluator and visualizer.
+//  context.cpp (MathCloud)
+//  MathCloud — Math expression parser, evaluator and visualizer.
 //
 //  Copyright (C) 2026 Alexander Sharzhukov
 //
@@ -16,9 +16,9 @@
 //  You should have received a copy of the GNU General Public License
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
-#include <tessera/legacy/core/context.hpp>
+#include <mathcloud/legacy/core/context.hpp>
 
-namespace tessera::legacy {
+namespace mathcloud::legacy {
     namespace core {
         context::context() : m_variables{}, m_constants{}, m_lastResult{} {
             InitConstants();

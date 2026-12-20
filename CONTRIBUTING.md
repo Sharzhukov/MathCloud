@@ -1,6 +1,6 @@
-# Contributing to Tessera
+# Contributing to MathCloud
 
-First off — thank you for considering contributing to Tessera!
+First off — thank you for considering contributing to MathCloud!
 Your help makes this project better.
 
 By participating, you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
@@ -153,8 +153,8 @@ repository root.
 ### Clone and build
 
 ```bash
-git clone https://github.com/Sharzhukov/Tessera.git
-cd Tessera
+git clone https://github.com/Sharzhukov/MathCloud.git
+cd MathCloud
 cmake --preset macos-debug        # or linux-debug / windows-debug
 cmake --build --preset macos-debug
 ctest --preset macos-debug --output-on-failure
@@ -171,7 +171,7 @@ ctest --preset macos-debug --output-on-failure
 Run the test binary directly:
 
 ```bash
-./build/macos-debug/bin/tessera_core_tests
+./build/macos-debug/bin/mathcloud_core_tests
 ```
 
 ---

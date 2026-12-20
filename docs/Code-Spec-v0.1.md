@@ -1,4 +1,4 @@
-# Tessera — Code Specification v0.1
+# MathCloud — Code Specification v0.1
 
 This is a design guide for the **new** expression engine, not a stable API
 reference. See the [technical specification](TechSpecific%20-%20v0.1.md) for
@@ -7,7 +7,7 @@ today. The implementation is intentionally left to the project author.
 
 ## 1. Purpose
 
-Tessera reads a mathematical expression as text, computes its value, and prints
+MathCloud reads a mathematical expression as text, computes its value, and prints
 the result. This spec covers:
 
 - the three-layer architecture,
@@ -40,9 +40,9 @@ result or error.
 
 | Location | Role today |
 |---|---|
-| [`include/common/AtomData.hpp`](../include/common/AtomData.hpp) | Defines the shared `tessera::common::Token` and `TokenKind`. |
-| [`include/tessera/current/core/`](../include/tessera/current/core/) and [`src/current/core/`](../src/current/core/) | Current engine work. The lexer does not yet emit a token stream; `Parser::userDataInput` is a stub, not an input validator. No working AST or evaluator is exposed to the apps. |
-| [`include/tessera/legacy/`](../include/tessera/legacy/) and [`src/legacy/`](../src/legacy/) | Separate legacy implementation exercised by the sandbox and legacy context tests. |
+| [`include/common/AtomData.hpp`](../include/common/AtomData.hpp) | Defines the shared `mathcloud::common::Token` and `TokenKind`. |
+| [`include/mathcloud/current/core/`](../include/mathcloud/current/core/) and [`src/current/core/`](../src/current/core/) | Current engine work. The lexer does not yet emit a token stream; `Parser::userDataInput` is a stub, not an input validator. No working AST or evaluator is exposed to the apps. |
+| [`include/mathcloud/legacy/`](../include/mathcloud/legacy/) and [`src/legacy/`](../src/legacy/) | Separate legacy implementation exercised by the sandbox and legacy context tests. |
 | [`app/main.cpp`](../app/main.cpp) | Line-based CLI, currently prints a placeholder. |
 | [`app/tui/main.cpp`](../app/tui/main.cpp) | Optional FTXUI input screen, currently acknowledges the line without evaluating it. |
 
@@ -71,7 +71,7 @@ The exact shape is your choice. Options:
 
 ### 4.3. Contents of a unit
 
-In the current `tessera::common::Token`:
+In the current `mathcloud::common::Token`:
 
 - `m_tokenKind` holds the category.
 - `m_tokenData` holds the source text.
@@ -403,7 +403,7 @@ Suggested new files, one per layer in `tests/`:
 
 Register the files explicitly in `tests/CMakeLists.txt`. The current Catch2
 target is legacy-only; give the new engine tests a target that also works
-with `TESSERA_BUILD_LEGACY=OFF`. Catch2 provides `main()` via
+with `MATHCLOUD_BUILD_LEGACY=OFF`. Catch2 provides `main()` via
 `Catch2::Catch2WithMain`.
 
 ### 8.3. Test naming
@@ -438,7 +438,7 @@ ctest --preset macos-debug --output-on-failure
 Or run the test binary directly:
 
 ```bash
-./build/macos-debug/bin/tessera_core_tests
+./build/macos-debug/bin/mathcloud_core_tests
 ```
 
 ### 8.6. Coverage (optional)
